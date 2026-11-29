@@ -1,0 +1,11 @@
+{"model": "flux",
+ "style": "3D Pixar style animated movie still, vertical frame, extremely vibrant saturated colors, glossy subsurface skin, cinematic lighting, big expressive glossy eyes, emotional face, high detail, no text, no letters",
+ "characters": {
+  "Tamatar": "Chhotu, a tiny cute round red tomato boy with a small green leaf hat, huge glossy brown eyes, tiny arms and legs",
+  "Mirchi": "Mirchi Maasi, a tall thin sly green chilli lady villain with narrow eyes, a sharp smirk and a red dupatta",
+  "Kaddu": "Dada Kaddu, a big kind old orange pumpkin grandpa with white moustache, round glasses and a walking stick"},
+ "images": [
+  {"id": "t1", "prompt": "{Tamatar} clinging terrified to a floating mango leaf in a rushing flooded village stream, big splashes, tears in his eyes, crying for help, dramatic stormy light", "seed": 11, "w": 768, "h": 1344},
+  {"id": "t2", "prompt": "{Mirchi} standing on a wooden bridge laughing evilly while holding a cut rope, the bridge behind her breaking, colorful vegetable village below, dramatic sunset", "seed": 12, "w": 768, "h": 1344},
+  {"id": "t3", "prompt": "{Kaddu} in a cosy colorful vegetable village market at sunset, smiling warmly, holding {Tamatar} in his hand, glowing lanterns, flowers", "seed": 13, "w": 768, "h": 1344}
+ ]}
