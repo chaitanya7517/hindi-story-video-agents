@@ -5,7 +5,8 @@
 //  - window.setup(data) / window.frame(t) used by tools/render.js
 //  A project adds scenes.js that defines: SETS, SCENES, CAST, CONFIG
 // =====================================================================
-const W = 1920, H = 1080;
+const W = document.getElementById('c').width, H = document.getElementById('c').height;   // 1920x1080, or 1080x1920 for Shorts
+const SUB = W > H ? { y: 958, size: 52, max: 44 } : { y: Math.round(H * .68), size: 68, max: 22 };
 const mainCanvas = document.getElementById('c');
 const mainCtx = mainCanvas.getContext('2d');
 let ctx = mainCtx;
@@ -405,14 +406,14 @@ function storyVignette() { const g = ctx.createRadialGradient(W / 2, H / 2, H * 
 function chunks(text, max = 44) { const w = text.split(' '), out = []; let cur = ''; for (const x of w) { if ((cur + ' ' + x).trim().length > max && cur) { out.push(cur.trim()); cur = x; } else cur += ' ' + x; } if (cur.trim()) out.push(cur.trim()); return out; }
 function subtitle(T) {
   const l = lineAt(T); if (!l || l.noSub) return;
-  const cs = chunks(l.text), tot = cs.reduce((a, c) => a + c.length, 0); let acc = l.start, part = cs[cs.length - 1];
+  const cs = chunks(l.text, SUB.max), tot = cs.reduce((a, c) => a + c.length, 0); let acc = l.start, part = cs[cs.length - 1];
   for (const c of cs) { const d = (l.end - l.start) * c.length / tot; if (T < acc + d) { part = c; break; } acc += d; }
   const who = CAST[l.speaker] || {}, label = who.hindi ? who.hindi + ': ' : '';
-  ctx.textBaseline = 'middle'; ctx.font = '800 52px Baloo'; const lw = ctx.measureText(label).width; ctx.font = '700 52px Baloo'; const tw = ctx.measureText(part).width + lw;
-  rrect(W / 2 - tw / 2 - 32, 958, tw + 64, 84, 22, 'rgba(10,8,20,0.62)');
+  ctx.textBaseline = 'middle'; ctx.font = `800 ${SUB.size}px Baloo`; const lw = ctx.measureText(label).width; ctx.font = `700 ${SUB.size}px Baloo`; const tw = ctx.measureText(part).width + lw;
+  rrect(W / 2 - tw / 2 - 32, SUB.y, tw + 64, SUB.size * 1.62, 22, 'rgba(10,8,20,0.62)'); const ty = SUB.y + SUB.size * .83;
   let x = W / 2 - tw / 2;
-  if (label) { ctx.font = '800 52px Baloo'; ctx.fillStyle = who.color || '#ffd166'; ctx.fillText(label, x, 1001); x += lw; }
-  ctx.font = '700 52px Baloo'; ctx.fillStyle = '#fff'; ctx.fillText(part, x, 1001);
+  if (label) { ctx.font = `800 ${SUB.size}px Baloo`; ctx.fillStyle = who.color || '#ffd166'; ctx.fillText(label, x, ty); x += lw; }
+  ctx.font = `700 ${SUB.size}px Baloo`; ctx.fillStyle = '#fff'; ctx.fillText(part, x, ty);
 }
 function bigText(text, y, a, size = 120) {
   if (a <= 0) return; ctx.save(); ctx.globalAlpha = a; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';

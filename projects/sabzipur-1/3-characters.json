@@ -1,0 +1,38 @@
+{
+ "style": "3D FLUX vertical Short",
+ "narrator_voice": "Dadi",
+ "characters": [
+  {
+   "name": "Dadi",
+   "hindi_name": "",
+   "voice": "f5",
+   "ref": "projects/kuber-ganesh/voices/dadi.wav",
+   "ref_text": "त्योहार आने वाला था और उसके पापा दिन-रात मिट्टी के दीये बना रहे थे। पापा बहुत थक गए थे।",
+   "look": ""
+  },
+  {
+   "name": "Chhotu",
+   "hindi_name": "छोटू",
+   "voice": "f5",
+   "ref": "projects/kuber-ganesh/voices/golu.wav",
+   "ref_text": "यह छोटा दीया मेरे पापा की मदद करेगा। इसमें मेरा बहुत सारा प्यार है!",
+   "look": "Chhotu, a tiny cute round red tomato boy with a small green leaf hat, huge glossy brown eyes, tiny arms and legs"
+  },
+  {
+   "name": "Mirchi",
+   "hindi_name": "मिर्ची मौसी",
+   "voice": "f5",
+   "ref": "projects/ganesh-dadi/voices/meena.wav",
+   "ref_text": "यह छोटा दीया मेरे पापा की मदद करेगा। इसमें मेरा बहुत सारा प्यार है!",
+   "look": "Mirchi Maasi, a tall thin sly green chilli lady villain with narrow eyes, a sharp smirk and a red dupatta"
+  },
+  {
+   "name": "Kaddu",
+   "hindi_name": "दादा कद्दू",
+   "voice": "f5",
+   "ref": "projects/kuber-ganesh/voices/baba.wav",
+   "ref_text": "अरे वाह! मिठी बेटा, तुम्हारे प्यार भरे दीये ने तो पूरे गाँव में उजाला कर दिया!",
+   "look": "Dada Kaddu, a big kind old orange pumpkin grandpa with white moustache, round glasses and a walking stick"
+  }
+ ]
+}

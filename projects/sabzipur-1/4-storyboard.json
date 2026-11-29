@@ -1,0 +1,124 @@
+{
+ "shots": [
+  {
+   "id": "s01",
+   "scene": 1,
+   "location": "sabzipur",
+   "set": "sabzipur",
+   "image": "p01",
+   "clip": null,
+   "lines": [
+    {
+     "speaker": "Chhotu",
+     "text": "बचाओ! कोई बचाओ! दादा जी!"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "scene": 2,
+   "location": "sabzipur",
+   "set": "sabzipur",
+   "image": "p02",
+   "clip": null,
+   "lines": [
+    {
+     "speaker": "Dadi",
+     "text": "उसी सुबह, सब्ज़ीपुर में मेला लगा था। छोटू टमाटर अपने दादा कद्दू के साथ बहुत ख़ुश था।"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "scene": 3,
+   "location": "sabzipur",
+   "set": "sabzipur",
+   "image": "p03",
+   "clip": null,
+   "lines": [
+    {
+     "speaker": "Dadi",
+     "text": "पर मिर्ची मौसी को छोटू से जलन थी।"
+    },
+    {
+     "speaker": "Mirchi",
+     "text": "हा हा! आज यह छोटू मेले तक नहीं पहुँचेगा!"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "scene": 3,
+   "location": "sabzipur",
+   "set": "sabzipur",
+   "image": "p04",
+   "clip": null,
+   "lines": [
+    {
+     "speaker": "Dadi",
+     "text": "जैसे ही छोटू पुल पर पहुँचा… कड़ाक! पुल टूट गया!"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "scene": 3,
+   "location": "sabzipur",
+   "set": "sabzipur",
+   "image": "p05",
+   "clip": null,
+   "lines": [
+    {
+     "speaker": "Chhotu",
+     "text": "आगे तो झरना है! मैं गिर जाऊँगा!"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "scene": 3,
+   "location": "sabzipur",
+   "set": "sabzipur",
+   "image": "p06",
+   "clip": null,
+   "lines": [
+    {
+     "speaker": "Kaddu",
+     "text": "छोटू! घबराओ मत! मेरी छड़ी पकड़ो!"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "scene": 3,
+   "location": "sabzipur",
+   "set": "sabzipur",
+   "image": "p07",
+   "clip": null,
+   "lines": [
+    {
+     "speaker": "Dadi",
+     "text": "छोटू ने छड़ी पकड़ी… पर तभी… छड़ी टूट गई!"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "scene": 3,
+   "location": "sabzipur",
+   "set": "sabzipur",
+   "image": "p08",
+   "clip": null,
+   "lines": [
+    {
+     "speaker": "Chhotu",
+     "text": "दादा जी…!"
+    },
+    {
+     "speaker": "Dadi",
+     "text": "क्या छोटू बच पाएगा? और मिर्ची मौसी को सज़ा मिलेगी? देखिए भाग दो में!"
+    }
+   ]
+  }
+ ]
+}

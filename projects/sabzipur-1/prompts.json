@@ -1,0 +1,67 @@
+{
+ "model": "flux",
+ "style": "3D Pixar style animated movie still, vertical frame, extremely vibrant saturated colors, glossy subsurface skin, cinematic lighting, big expressive glossy eyes, emotional face, high detail, no text, no letters",
+ "characters": {
+  "Chhotu": "Chhotu, a tiny cute round red tomato boy with a small green leaf hat, huge glossy brown eyes, tiny arms and legs",
+  "Mirchi": "Mirchi Maasi, a tall thin sly green chilli lady villain with narrow eyes, a sharp smirk and a red dupatta",
+  "Kaddu": "Dada Kaddu, a big kind old orange pumpkin grandpa with white moustache, round glasses and a walking stick"
+ },
+ "images": [
+  {
+   "id": "p01",
+   "prompt": "{Chhotu} clinging terrified to a floating mango leaf in a rushing flooded village stream, big splashes, tears in his eyes, screaming for help, dramatic stormy light",
+   "seed": 300,
+   "w": 768,
+   "h": 1344
+  },
+  {
+   "id": "p02",
+   "prompt": "a colorful happy vegetable village fair at morning, {Kaddu} walking with {Chhotu} sitting on his shoulder, both laughing, balloons, sweets stalls, flowers, bright sunshine",
+   "seed": 301,
+   "w": 768,
+   "h": 1344
+  },
+  {
+   "id": "p03",
+   "prompt": "{Mirchi} hiding behind a wooden rope bridge over a stream, secretly cutting the rope with a small knife, evil smirk, looking sideways, sunny village behind",
+   "seed": 302,
+   "w": 768,
+   "h": 1344
+  },
+  {
+   "id": "p04",
+   "prompt": "{Chhotu} falling from a breaking wooden rope bridge into a rushing stream, planks flying, shocked open mouth, splash below, dramatic action",
+   "seed": 303,
+   "w": 768,
+   "h": 1344
+  },
+  {
+   "id": "p05",
+   "prompt": "{Chhotu} on a small mango leaf boat racing towards the edge of a huge waterfall, mist and rainbow, terrified face, wide shot from behind showing the drop",
+   "seed": 304,
+   "w": 768,
+   "h": 1344
+  },
+  {
+   "id": "p06",
+   "prompt": "{Kaddu} running along the river bank and stretching his long wooden walking stick towards the water, determined brave face, splashes",
+   "seed": 305,
+   "w": 768,
+   "h": 1344
+  },
+  {
+   "id": "p07",
+   "prompt": "close-up of an old wooden walking stick snapping in two over a rushing river, splinters flying, water droplets, dramatic slow motion",
+   "seed": 306,
+   "w": 768,
+   "h": 1344
+  },
+  {
+   "id": "p08",
+   "prompt": "{Chhotu} hanging on the very edge of a giant waterfall holding a thin root with one hand, tears, looking up for help, huge drop below, epic dramatic light",
+   "seed": 307,
+   "w": 768,
+   "h": 1344
+  }
+ ]
+}

@@ -27,6 +27,7 @@ const server = http.createServer((req, res) => {
   const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
   page.on('pageerror', e => { console.error('PAGE ERROR', e.message); process.exitCode = 1; });
   await page.goto(`http://127.0.0.1:${port}/projects/${name}/animation.html`);
+  const [cw, ch] = await page.evaluate(() => [W, H]); if (cw !== 1920) await page.setViewportSize({ width: cw, height: ch });
   const script = J('2-script.json');
   const end = await page.evaluate(d => window.setup(d), { timeline: J('6-timeline.json'), storyboard: J('4-storyboard.json'), title: script.title, moral: script.moral });
   const shots = J('6-timeline.json').shots;
